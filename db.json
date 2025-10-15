@@ -1,22 +1,22 @@
 {
- "users": [
+ "register": [
     {
       "id": 1,
       "firstname": "Joshua Mark",
       "lastname": "Playda",
-      "email": "joshplay@email.com",
+      "email": "joshplay@gmail.com",
       "password": "password123"
     },
     {
       "id": 2,
       "name": "Jane Smith",
-      "email": "janesmith@email.com",
+      "email": "janesmith@gmail.com",
       "password": "mypassword"
     },
     {
       "id": 3,
       "name": "Carlos Mendoza",
-      "email": "carlosm@email.com",
+      "email": "carlosm@gmail.com",
       "password": "librarypass"
     }
   ]
